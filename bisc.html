@@ -1,0 +1,1091 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BISC - Trung tâm Đào tạo Kế toán - Kiểm toán - Tài chính</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f8f9fa;
+        }
+        .nav-item .submenu {
+            display: none;
+            position: absolute;
+            background-color: white;
+            box-shadow: 0 8px 16px rgba(0,0,0,0.1);
+            z-index: 100;
+            min-width: 240px;
+            border-radius: 8px;
+            border: 1px solid #e5e7eb;
+        }
+        .nav-item:hover .submenu {
+            display: block;
+        }
+        .submenu .submenu {
+            left: 100%;
+            top: -1px;
+        }
+        .main-content-page {
+            display: none;
+        }
+        .main-content-page.active {
+            display: block;
+        }
+        .yellow-accent {
+            border-bottom: 3px solid #facc15;
+            padding-bottom: 8px;
+            display: inline-block;
+        }
+        .card-hover:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+        }
+        .partner-logo {
+            transition: transform 0.3s ease;
+        }
+        .partner-logo:hover {
+            transform: scale(1.1);
+        }
+    </style>
+</head>
+<body class="text-gray-800">
+
+    <!-- Header -->
+    <header class="sticky-header">
+        <div class="bg-blue-800 text-white text-sm py-2 px-4">
+            <div class="container mx-auto flex justify-between items-center">
+                <div class="flex items-center space-x-4">
+                    <span><i class="fas fa-phone-alt"></i> 0858822168</span>
+                    <span><i class="fas fa-envelope"></i> training@bisc.edu.vn</span>
+                </div>
+                <div class="flex items-center space-x-4">
+                    <a href="#" class="hover:underline">Tin tức</a>
+                    <a href="#" class="hover:underline">Tuyển dụng</a>
+                    <a href="#" class="hover:underline">Liên hệ</a>
+                    <a href="#" class="bg-yellow-500 hover:bg-yellow-600 text-blue-900 px-4 py-1 rounded-full font-bold">Đăng ký tư vấn</a>
+                </div>
+            </div>
+        </div>
+
+    <!-- Header -->
+    <header class="bg-white shadow-md sticky top-0 z-50">
+        <div class="container mx-auto px-4">
+            <div class="flex justify-between items-center py-3">
+                <a href="#" class="flex items-center space-x-2 page-link" data-target="home">
+                    <img src="https://placehold.co/120x40/003366/FFFFFF?text=BISC" alt="BISC Logo" class="h-10">
+                    <img src="https://placehold.co/60x40/FFFFFF/003366?text=ACCA" alt="ACCA Logo" class="h-10">
+                </a>
+
+                <!-- Desktop Navigation -->
+                <nav class="hidden lg:flex items-center space-x-6">
+                    <div class="nav-item relative group">
+                        <a href="#" class="font-semibold text-gray-700 hover:text-yellow-500 transition duration-300 page-link" data-target="acca">ACCA</a>
+                        <div class="submenu mt-2 rounded-md shadow-lg">
+                            <a href="#acca-overview" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100">Tổng quan về ACCA</a>
+                            <a href="#acca-why" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100">Tại sao nên chọn ACCA</a>
+                            <a href="#acca-conditions" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100">Điều kiện học ACCA</a>
+                            <div class="nav-item relative">
+                                <a href="#fia" class="flex justify-between items-center w-full px-4 py-2 text-sm text-gray-700 hover:bg-gray-100">Chương trình FIA <i class="fas fa-chevron-right text-xs"></i></a>
+                                <div class="submenu">
+                                    <a href="#fia-overview" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100">Tổng quan về FIA</a>
+                                    <a href="#fia-program" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100">Chương trình học FIA</a>
+                                </div>
+                            </div>
+                            <div class="nav-item relative">
+                                <a href="#acca-program" class="flex justify-between items-center w-full px-4 py-2 text-sm text-gray-700 hover:bg-gray-100">Chương trình ACCA <i class="fas fa-chevron-right text-xs"></i></a>
+                                <div class="submenu">
+                                    <a href="#applied-knowledge" class="block px-4 py-2 text-sm font-bold text-gray-800">Cấp độ Applied Knowledge</a>
+                                    <a href="#bt" class="block pl-8 pr-4 py-2 text-sm text-gray-700 hover:bg-gray-100">Business Technology (BT)</a>
+                                    <a href="#ma" class="block pl-8 pr-4 py-2 text-sm text-gray-700 hover:bg-gray-100">Management Accounting (MA)</a>
+                                    <a href="#fa" class="block pl-8 pr-4 py-2 text-sm text-gray-700 hover:bg-gray-100">Financial Accounting (FA)</a>
+                                    <a href="#applied-skill" class="block px-4 py-2 text-sm font-bold text-gray-800">Cấp độ Applied Skill</a>
+                                    <a href="#lw" class="block pl-8 pr-4 py-2 text-sm text-gray-700 hover:bg-gray-100">Corporate and Business Law (LW)</a>
+                                    <a href="#pm" class="block pl-8 pr-4 py-2 text-sm text-gray-700 hover:bg-gray-100">Performance Management (PM)</a>
+                                     <a href="#tx" class="block pl-8 pr-4 py-2 text-sm text-gray-700 hover:bg-gray-100">Taxation (TX)</a>
+                                    <a href="#fr" class="block pl-8 pr-4 py-2 text-sm text-gray-700 hover:bg-gray-100">Financial Reporting (FR)</a>
+                                    <a href="#aa" class="block pl-8 pr-4 py-2 text-sm text-gray-700 hover:bg-gray-100">Audit and Assurance (AA)</a>
+                                    <a href="#fm" class="block pl-8 pr-4 py-2 text-sm text-gray-700 hover:bg-gray-100">Financial Management (FM)</a>
+                                    <a href="#strategic-professional" class="block px-4 py-2 text-sm font-bold text-gray-800">Cấp độ Strategic Professional</a>
+                                    <a href="#sbl" class="block pl-8 pr-4 py-2 text-sm text-gray-700 hover:bg-gray-100">Strategic Business Leader (SBL)</a>
+                                    <a href="#sbr" class="block pl-8 pr-4 py-2 text-sm text-gray-700 hover:bg-gray-100">Strategic Business Reporting (SBR)</a>
+                                </div>
+                            </div>
+                            <a href="#acca-fees" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100">Chương trình ACCA cập nhật 2027</a>
+                            <a href="#acca-schedule" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100">Lịch khai giảng ACCA</a>
+                            <a href="#acca-exam" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100">Lịch thi ACCA</a>
+                            <a href="#acca-fees" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100">Lệ phí & phí</a>
+                            <a href="#acca-fees" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100">ACCA Remote Exam</a>
+                        </div>
+                    </div>
+                    <div class="nav-item relative group">
+                        <a href="#" class="font-semibold text-gray-700 hover:text-yellow-500 transition duration-300 page-link" data-target="cfa">CFA</a>
+                         <div class="submenu mt-2 rounded-md shadow-lg">
+                            <a href="#cfa-overview" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100">Tổng quan về CFA</a>
+                            <a href="#cfa-why" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100">Tại sao nên chọn CFA</a>
+                            <a href="#cfa-conditions" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100">Điều kiện học CFA</a>
+                            <div class="nav-item relative">
+                                <a href="#fia" class="flex justify-between items-center w-full px-4 py-2 text-sm text-gray-700 hover:bg-gray-100">Chương trình CFA <i class="fas fa-chevron-right text-xs"></i></a>
+                                <div class="submenu">
+                                    <a href="#fia-overview" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100">CFA Level I</a>
+                                    <a href="#fia-program" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100">CFA Level II</a>
+                                    <a href="#fia-program" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100">CFA Level III</a>
+                                </div>
+                            </div>
+                            <a href="#cfa-overview" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100">Lịch khai giảng CFA</a>
+                            <a href="#cfa-overview" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100">Lịch thi CFA</a>
+                            <a href="#cfa-overview" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100">Lệ phí & phí</a>
+                        </div>
+                    </div>
+
+                    <div class="nav-item relative group">
+                        <a href="#" class="font-semibold text-gray-700 hover:text-yellow-500 transition duration-300 page-link" data-target="big4">Thi đỗ Big4</a>
+                        <div class="submenu mt-2 rounded-md shadow-lg">
+                            <a href="#big4-overview" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100">Giới thiệu về Big4</a>
+                            <div class="nav-item relative">
+                                <a href="#fia" class="flex justify-between items-center w-full px-4 py-2 text-sm text-gray-700 hover:bg-gray-100">Kỹ năng tuyển dụng <i class="fas fa-chevron-right text-xs"></i></a>
+                                <div class="submenu">
+                                    <a href="#fia-overview" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100">Kỹ năng viết CV</a>
+                                    <a href="#fia-program" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100">Kỹ năng giao tiếp & phỏng vấn</a>
+                                    <a href="#fia-program" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100">Kỹ năng thuyết trình</a>
+                                    <a href="#fia-program" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100">Kỹ năng excel</a>
+                                    <a href="#fia-program" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100">Tin học văn phòng</a>
+                                </div>
+                            </div>
+                            <a href="#big4-preparation" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100">Hành trang Big4</a>
+                            <a href="#big4-interview" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100">Thực hành Chiến binh Kiểm toán</a>
+                    </div>
+                </div>
+                    <div class="nav-item relative group">
+                        <a href="#" class="font-semibold text-gray-700 hover:text-yellow-500 transition duration-300 page-link" data-target="short-courses">Khoá ngắn hạn</a>
+                        <div class="submenu mt-2 rounded-md shadow-lg">
+                            <a href="#short-courses-overview" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100">Kế toán</a>
+                            <a href="#short-courses-list" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100">Kiểm toán</a>
+                            <a href="#short-courses-schedule" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100">Tài chính</a>
+                            <a href="#short-courses-others" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100">Tiếng Anh</a>
+                    </div>
+                </div>
+                     <a href="#" class="font-semibold text-gray-700 hover:text-yellow-500 transition duration-300 page-link" data-target="inhouse">Đào tạo Inhouse</a>
+                     <div class="nav-item relative group">
+                        <a href="#" class="font-semibold text-gray-700 hover:text-yellow-500 transition duration-300 page-link" data-target="online">Đào tạo Online</a>
+                        <div class="submenu mt-2 rounded-md shadow-lg">
+                            <a href="#online-overview" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100">Tại sao nên lựa chọn BISC</a>
+                            <a href="#online-schedule" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100">Lợi ích khi học Online</a>
+                            <a href="#online-courses" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100">Hướng dẫn học Online</a>
+                            <a href="#online-registration" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100">Hướng dẫn thanh toán</a>
+                    </div>
+                </div>
+                    <a href="#" class="font-semibold text-gray-700 hover:text-yellow-500 transition duration-300 page-link" data-target="scholarship">Ưu đãi - học bổng</a>
+                </nav>
+
+                <!-- Mobile Menu Button -->
+                <div class="lg:hidden">
+                    <button id="mobile-menu-button" class="text-gray-700 focus:outline-none">
+                        <i class="fas fa-bars text-2xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+        <!-- Mobile Navigation -->
+        <div id="mobile-menu" class="hidden lg:hidden bg-white border-t border-gray-200">
+             <a href="#" class="block px-4 py-3 text-gray-700 hover:bg-gray-100 page-link" data-target="home">Trang chủ</a>
+             <a href="#" class="block px-4 py-3 text-gray-700 hover:bg-gray-100 page-link" data-target="acca">ACCA</a>
+             <a href="#" class="block px-4 py-3 text-gray-700 hover:bg-gray-100 page-link" data-target="cfa">CFA</a>
+             <a href="#" class="block px-4 py-3 text-gray-700 hover:bg-gray-100 page-link" data-target="big4">Thi đỗ Big4</a>
+             <a href="#" class="block px-4 py-3 text-gray-700 hover:bg-gray-100 page-link" data-target="short-courses">Khoá ngắn hạn</a>
+             <a href="#" class="block px-4 py-3 text-gray-700 hover:bg-gray-100 page-link" data-target="inhouse">Đào tạo Inhouse</a>
+             <a href="#" class="block px-4 py-3 text-gray-700 hover:bg-gray-100 page-link" data-target="online">Đào tạo Online</a>
+             <a href="#" class="block px-4 py-3 text-gray-700 hover:bg-gray-100 page-link" data-target="scholarship">Ưu đãi - học bổng</a>
+        </div>
+    </header>
+
+    <main id="main-content">
+        <!-- Home Page Content -->
+        <div id="home" class="main-content-page active">
+            <!-- Hero Banner -->
+            <section class="relative bg-cover bg-center text-white py-32 md:py-48" style="background-image: url('https://placehold.co/1920x800/2d3748/ffffff?text=BISC+Banner');">
+                <div class="absolute inset-0 bg-black opacity-50"></div>
+                <div class="container mx-auto px-4 text-center relative z-10">
+                    <h1 class="text-4xl md:text-6xl font-extrabold leading-tight mb-4">Học thử ICAEW CFAB 0 ĐỒNG</h1>
+                    <p class="text-lg md:text-xl mb-8 max-w-2xl mx-auto">Trải nghiệm chương trình học chuẩn quốc tế hoàn toàn miễn phí để chinh phục đỉnh cao sự nghiệp trong ngành Tài chính - Kế toán.</p>
+                    <a href="#register-form" class="bg-yellow-400 hover:bg-yellow-500 text-gray-900 font-bold py-4 px-10 rounded-full text-lg transition duration-300 transform hover:scale-105">Đăng ký học ngay</a>
+                </div>
+            </section>
+
+            <section class="py-20 bg-white">
+    <div class="container mx-auto px-4">
+        <div class="flex justify-between items-center mb-12">
+            <h2 class="text-3xl md:text-4xl font-bold"><span class="text-yellow-600">Khoá học nổi bật</span></h2>
+            <a href="#" class="font-semibold text-yellow-600 hover:text-yellow-700 transition duration-300">Xem tất cả <i class="fas fa-arrow-right ml-1"></i></a>
+        </div>
+
+        <div class="slider-container relative">
+            <div class="flex transition-transform duration-500 ease-in-out slider-wrapper" style="transform: translateX(0);">
+                <div class="flex-none w-1/3 p-4">
+                    <div class="bg-white rounded-lg shadow-lg overflow-hidden card-hover transition duration-300">
+                        <img src="https://placehold.co/600x400/e2e8f0/333333?text=Audit+and+Assurance" alt="Course Image" class="w-full h-56 object-cover">
+                        <div class="p-6">
+                            <h3 class="text-xl font-bold mb-2">Audit and Assurance (AA)</h3>
+                            <div class="flex items-center text-sm text-gray-600 mb-4 space-x-4">
+                                <span><i class="far fa-calendar-alt mr-1"></i> Bắt đầu: 20/08/2025</span>
+                                <span><i class="far fa-clock mr-1"></i> 32 giờ học</span>
+                            </div>
+                            <p class="text-gray-700 mb-4">Cung cấp kiến thức nền tảng về kiểm toán và các dịch vụ đảm bảo, chuẩn bị cho kỳ thi ACCA.</p>
+                            <div class="flex justify-between items-center">
+                                <p class="text-sm font-medium">GV: Ths. Lan Anh</p>
+                                <a href="#" class="bg-blue-900 text-white font-semibold py-2 px-4 rounded-md hover:bg-blue-800 transition">Xem chi tiết</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="flex-none w-1/3 p-4">
+                    <div class="bg-white rounded-lg shadow-lg overflow-hidden card-hover transition duration-300">
+                        <img src="https://placehold.co/600x400/e2e8f0/333333?text=Financial+Reporting" alt="Course Image" class="w-full h-56 object-cover">
+                        <div class="p-6">
+                            <h3 class="text-xl font-bold mb-2">Financial Reporting (FR)</h3>
+                            <div class="flex items-center text-sm text-gray-600 mb-4 space-x-4">
+                                <span><i class="far fa-calendar-alt mr-1"></i> Bắt đầu: 01/09/2025</span>
+                                <span><i class="far fa-clock mr-1"></i> 30 giờ học</span>
+                            </div>
+                            <p class="text-gray-700 mb-4">Nắm vững các nguyên tắc và chuẩn mực lập báo cáo tài chính quốc tế (IFRS).</p>
+                            <div class="flex justify-between items-center">
+                                <p class="text-sm font-medium">GV: Mr. Hùng Nguyễn</p>
+                                <a href="#" class="bg-blue-900 text-white font-semibold py-2 px-4 rounded-md hover:bg-blue-800 transition">Xem chi tiết</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="flex-none w-1/3 p-4">
+                    <div class="bg-white rounded-lg shadow-lg overflow-hidden card-hover transition duration-300">
+                        <img src="https://placehold.co/600x400/e2e8f0/333333?text=Hành+trang+Big4" alt="Course Image" class="w-full h-56 object-cover">
+                        <div class="p-6">
+                            <h3 class="text-xl font-bold mb-2">Hành trang Big4</h3>
+                            <div class="flex items-center text-sm text-gray-600 mb-4 space-x-4">
+                                <span><i class="far fa-calendar-alt mr-1"></i> Bắt đầu: 15/09/2025</span>
+                                <span><i class="far fa-clock mr-1"></i> 22 giờ học</span>
+                            </div>
+                            <p class="text-gray-700 mb-4">Trang bị kỹ năng viết CV, phỏng vấn và kiến thức chuyên ngành để chinh phục nhà tuyển dụng Big4.</p>
+                            <div class="flex justify-between items-center">
+                                <p class="text-sm font-medium">GV: Ms. Phương Thảo</p>
+                                <a href="#" class="bg-blue-900 text-white font-semibold py-2 px-4 rounded-md hover:bg-blue-800 transition">Xem chi tiết</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <button class="absolute top-1/2 left-4 transform -translate-y-1/2 p-2 rounded-full bg-white shadow-md z-10 transition-colors duration-300 hover:bg-gray-200" id="prev-btn">
+                <i class="fas fa-chevron-left text-gray-600"></i>
+            </button>
+            <button class="absolute top-1/2 right-4 transform -translate-y-1/2 p-2 rounded-full bg-white shadow-md z-10 transition-colors duration-300 hover:bg-gray-200" id="next-btn">
+                <i class="fas fa-chevron-right text-gray-600"></i>
+            </button>
+        </div>
+
+        <div class="text-center mt-12">
+            <a href="#register-form" class="bg-yellow-400 hover:bg-yellow-500 text-gray-900 font-bold py-4 px-10 rounded-full text-lg transition duration-300 transform hover:scale-105">HỌC THỬ MIỄN PHÍ NGAY TẠI ĐÂY</a>
+        </div>
+    </div>
+</section>
+
+            <!-- Schedule -->
+            <section class="py-20">
+                <div class="container mx-auto px-4">
+                    <h2 class="text-3xl md:text-4xl font-bold text-center mb-4"><span class="yellow-accent">Lịch Khai Giảng</span></h2>
+                    <p class="text-center text-gray-600 mb-10 max-w-3xl mx-auto">Lịch khai giảng các chương trình học tại BISC được cập nhật mới nhất tại đây. <a href="#register-form" class="text-yellow-600 font-semibold hover:underline">Đăng ký học thử miễn phí các môn ICAEW tại đây</a>.</p>
+                    <div class="bg-white p-8 rounded-xl shadow-lg">
+                        <div class="space-y-8">
+                            <div>
+                                <h3 class="text-2xl font-bold text-blue-900 mb-4">Level 1: Certificate </h3>
+                                <div class="overflow-x-auto">
+                                    <table class="w-full text-left border-collapse">
+                                        <thead class="bg-gray-100">
+                                            <tr>
+                                                <th class="p-4 font-semibold">Môn học</th>
+                                                <th class="p-4 font-semibold">Ngày khai giảng</th>
+                                                <th class="p-4 font-semibold">Lịch học</th>
+                                            </tr>
+                                        </thead>
+                                        <tbody>
+                                            <tr class="border-b">
+                                                <td class="p-4">Accounting</td>
+                                                <td class="p-4">01/09/2025</td>
+                                                <td class="p-4">Thứ 2-4-6 (18:30 - 21:00)</td>
+                                            </tr>
+                                            <tr class="border-b">
+                                                <td class="p-4">Management Information</td>
+                                                <td class="p-4">02/09/2025</td>
+                                                <td class="p-4">Thứ 3-5-7 (18:30 - 21:00)</td>
+                                            </tr>
+                                            <tr class="border-b">
+                                                <td class="p-4">Business, Technology and Finance</td>
+                                                <td class="p-4">08/09/2025</td>
+                                                 <td class="p-4">Thứ 2-4-6 (18:30 - 21:00)</td>
+                                            </tr>
+                                            <tr class="border-b">
+                                                <td class="p-4">Law</td>
+                                                <td class="p-4">09/09/2025</td>
+                                                <td class="p-4">Thứ 3-5-7 (18:30 - 21:00)</td>
+                                            </tr>
+                                            <tr class="border-b">
+                                                <td class="p-4">Principles of Taxation</td>
+                                                <td class="p-4">10/09/2025</td>
+                                                <td class="p-4">Thứ 2-4-6 (18:30 - 21:00)</td>
+                                            </tr>
+                                            <tr class="border-b">
+                                                <td class="p-4">Assurance</td>
+                                                <td class="p-4">11/09/2025</td>
+                                                <td class="p-4">Thứ 3-5-7 (18:30 - 21:00)</td>
+                                            </tr>
+                                        </tbody>
+                                    </table>
+                                </div>
+                            </div>
+                            <div>
+                                <h3 class="text-2xl font-bold text-blue-900 mb-4">Level 2: Professional </h3>
+                                <div class="overflow-x-auto">
+                                    <table class="w-full text-left border-collapse">
+                                        <thead class="bg-gray-100">
+                                            <tr>
+                                                <th class="p-4 font-semibold">Môn học</th>
+                                                <th class="p-4 font-semibold">Ngày khai giảng</th>
+                                                <th class="p-4 font-semibold">Lịch học</th>
+                                            </tr>
+                                        </thead>
+                                        <tbody>
+                                            <tr class="border-b">
+                                                <td class="p-4">Financial Accounting and Reporting</td>
+                                                <td class="p-4">15/09/2025</td>
+                                                <td class="p-4">Thứ 3-5 (18:30 - 21:00)</td>
+                                            </tr>
+                                            <tr class="border-b">
+                                                <td class="p-4">Audit and Assurance</td>
+                                                <td class="p-4">16/09/2025</td>
+                                                <td class="p-4">Thứ 2-4 (18:30 - 21:00)</td>
+                                            </tr>
+                                            <tr class="border-b">
+                                                <td class="p-4">Business Planning</td>
+                                                <td class="p-4">17/09/2025</td>
+                                                <td class="p-4">Thứ 3-5 (18:30 - 21:00)</td>
+                                            </tr>
+                                            <tr class="border-b">
+                                                <td class="p-4">Business Strategy and Technology </td>
+                                                <td class="p-4">18/09/2025</td>
+                                                <td class="p-4">Thứ 2-4 (18:30 - 21:00)</td>
+                                            </tr>
+                                            <tr class="border-b">
+                                                <td class="p-4">Tax Compliance</td>
+                                                <td class="p-4">19/09/2025</td>
+                                                <td class="p-4">Thứ 3-5 (18:30 - 21:00)</td>
+                                            </tr>
+                                            <tr class="border-b">
+                                                <td class="p-4">Financial Management</td>
+                                                <td class="p-4">20/09/2025</td>
+                                                <td class="p-4">Thứ 2-4 (18:30 - 21:00)</td>
+                                            </tr>
+                                        </tbody>
+                                    </table>
+                                </div>
+                            </div>
+                            <div>
+                                <h3 class="text-2xl font-bold text-blue-900 mb-4">Level 3: Advanced </h3>
+                                <div class="overflow-x-auto">
+                                    <table class="w-full text-left border-collapse">
+                                        <thead class="bg-gray-100">
+                                            <tr>
+                                                <th class="p-4 font-semibold">Môn học</th>
+                                                <th class="p-4 font-semibold">Ngày khai giảng</th>
+                                                <th class="p-4 font-semibold">Lịch học</th>
+                                            </tr>
+                                        </thead>
+                                        <tbody>
+                                            <tr class="border-b">
+                                                <td class="p-4">Corporate Reporting</td>
+                                                <td class="p-4">22/09/2025</td>
+                                                <td class="p-4">Thứ 2-4 (18:30 - 21:00)</td>
+                                            </tr>
+                                            <tr class="border-b">
+                                                <td class="p-4">Strategic Business Reporting</td>
+                                                <td class="p-4">23/09/2025</td>
+                                                <td class="p-4">Thứ 3-5 (18:30 - 21:00)</td>
+                                            </tr>
+                                            <tr class="border-b">
+                                                <td class="p-4">Case Study</td>
+                                                <td class="p-4">24/09/2025</td>
+                                                <td class="p-4">Thứ 2-4 (18:30 - 21:00)</td>
+                                            </tr>
+                                        </tbody>
+                                    </table>
+                                </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Achievements -->
+            <section class="py-20 bg-blue-900 text-white">
+                <div class="container mx-auto px-4">
+                    <div class="grid md:grid-cols-2 gap-12 items-center">
+                        <div>
+                            <h2 class="text-3xl md:text-4xl font-bold mb-6"><span class="border-b-4 border-yellow-400 pb-2">Thành Tựu </span></h2>
+                            <p class="text-lg leading-relaxed">BISC tự hào là đơn vị đào tạo chứng chỉ quốc tế và các khoá học chuyên ngành hàng đầu trong lĩnh vực Kế toán - Kiểm toán và Tài chính với 100% đội ngũ giảng viên sở hữu bằng cấp quốc tế cùng kinh nghiệm làm việc tại các công ty Big4, Ngân hàng, tổ chức tài chính và nhiều doanh nghiệp lớn trong và ngoài nước.</p>
+                        </div>
+                        <div class="grid grid-cols-2 gap-6 text-center">
+                            <div class="bg-white text-blue-900 p-6 rounded-lg shadow-lg">
+                                <p class="text-4xl font-extrabold">10000+</p>
+                                <p class="font-semibold mt-2">Học viên</p>
+                            </div>
+                            <div class="bg-white text-blue-900 p-6 rounded-lg shadow-lg">
+                                <p class="text-4xl font-extrabold">99+</p>
+                                <p class="font-semibold mt-2">Khoá học</p>
+                            </div>
+                            <div class="bg-white text-blue-900 p-6 rounded-lg shadow-lg">
+                                <p class="text-4xl font-extrabold">90%</p>
+                                <p class="font-semibold mt-2">Độ hài lòng</p>
+                            </div>
+                            <div class="bg-white text-blue-900 p-6 rounded-lg shadow-lg">
+                                <p class="text-4xl font-extrabold">6000+</p>
+                                <p class="font-semibold mt-2">Video bài giảng</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Lecturers -->
+            <section class="py-20 bg-white">
+                <div class="container mx-auto px-4">
+                    <h2 class="text-3xl md:text-4xl font-bold text-center mb-4"><span class="yellow-accent">Đội Ngũ Giảng Viên</span></h2>
+                    <p class="text-center text-gray-600 mb-12 max-w-3xl mx-auto">Giảng viên tại BISC với nhiều kinh nghiệm giảng dạy và làm việc thực tế sẽ mang đến những kiến thức và kinh nghiệm quý báu cho học viên.</p>
+                    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
+                        <!-- Lecturer Card -->
+                        <div class="text-center bg-gray-50 p-6 rounded-lg card-hover transition duration-300">
+                            <img src="https://placehold.co/200x200/a0aec0/ffffff?text=GV" alt="Lecturer" class="w-32 h-32 rounded-full mx-auto mb-4 border-4 border-white shadow-md">
+                            <h3 class="text-xl font-bold">Ths. Nguyễn Thị Lan Anh</h3>
+                            <p class="text-yellow-600 font-semibold mb-2">Senior Manager at PwC</p>
+                            <p class="text-gray-600">Dạy môn: Audit & Assurance (AA)</p>
+                        </div>
+                        <!-- Lecturer Card -->
+                        <div class="text-center bg-gray-50 p-6 rounded-lg card-hover transition duration-300">
+                            <img src="https://placehold.co/200x200/a0aec0/ffffff?text=GV" alt="Lecturer" class="w-32 h-32 rounded-full mx-auto mb-4 border-4 border-white shadow-md">
+                            <h3 class="text-xl font-bold">Mr. Trần Minh Hùng</h3>
+                            <p class="text-yellow-600 font-semibold mb-2">Finance Director at Vingroup</p>
+                            <p class="text-gray-600">Dạy môn: Financial Management (FM)</p>
+                        </div>
+                        <!-- Lecturer Card -->
+                        <div class="text-center bg-gray-50 p-6 rounded-lg card-hover transition duration-300">
+                            <img src="https://placehold.co/200x200/a0aec0/ffffff?text=GV" alt="Lecturer" class="w-32 h-32 rounded-full mx-auto mb-4 border-4 border-white shadow-md">
+                            <h3 class="text-xl font-bold">Ms. Lê Phương Thảo</h3>
+                            <p class="text-yellow-600 font-semibold mb-2">HR Specialist at Deloitte</p>
+                            <p class="text-gray-600">Dạy môn: Kỹ năng mềm Big4</p>
+                        </div>
+                        <!-- Lecturer Card -->
+                        <div class="text-center bg-gray-50 p-6 rounded-lg card-hover transition duration-300">
+                            <img src="https://placehold.co/200x200/a0aec0/ffffff?text=GV" alt="Lecturer" class="w-32 h-32 rounded-full mx-auto mb-4 border-4 border-white shadow-md">
+                            <h3 class="text-xl font-bold">Dr. Hoàng Văn Đức</h3>
+                            <p class="text-yellow-600 font-semibold mb-2">CFA Charterholder</p>
+                            <p class="text-gray-600">Dạy môn: CFA Level I, II</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            
+            <!-- Outstanding Students -->
+            <section class="py-20">
+                <div class="container mx-auto px-4">
+                    <h2 class="text-3xl md:text-4xl font-bold text-center mb-4"><span class="yellow-accent">Học Viên Tiêu Biểu Của Chúng Tôi</span></h2>
+                    <p class="text-center text-gray-600 mb-12 max-w-3xl mx-auto">Những học viên đạt thành tích cao nhất trong học tập và các cuộc thi chuyên ngành.</p>
+                    <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                        <!-- Student Card -->
+                        <div class="bg-white rounded-lg shadow-lg p-6 text-center card-hover transition duration-300">
+                            <img src="https://placehold.co/200x200/a0aec0/ffffff?text=HV" alt="Student" class="w-32 h-32 rounded-full mx-auto mb-4 border-4 border-white shadow-md">
+                            <h3 class="text-xl font-bold">Hoàng Thùy Linh</h3>
+                            <p class="text-yellow-600 font-semibold">Top 5 điểm số cao nhất kỳ thi CFAB</p>
+                            <p class="text-gray-600 mt-2">"Khóa học tại BISC đã giúp em hệ thống hóa kiến thức và tự tin chinh phục kỳ thi."</p>
+                        </div>
+                        <!-- Student Card -->
+                        <div class="bg-white rounded-lg shadow-lg p-6 text-center card-hover transition duration-300">
+                            <img src="https://placehold.co/200x200/a0aec0/ffffff?text=HV" alt="Student" class="w-32 h-32 rounded-full mx-auto mb-4 border-4 border-white shadow-md">
+                            <h3 class="text-xl font-bold">Trần Quốc Tuấn</h3>
+                            <p class="text-yellow-600 font-semibold">ACCA Prize Winner - Môn SBR</p>
+                            <p class="text-gray-600 mt-2">"Giảng viên tận tâm và phương pháp học hiệu quả là chìa khóa thành công của em."</p>
+                        </div>
+                        <!-- Student Card -->
+                        <div class="bg-white rounded-lg shadow-lg p-6 text-center card-hover transition duration-300">
+                            <img src="https://placehold.co/200x200/a0aec0/ffffff?text=HV" alt="Student" class="w-32 h-32 rounded-full mx-auto mb-4 border-4 border-white shadow-md">
+                            <h3 class="text-xl font-bold">Nguyễn Mai Phương</h3>
+                            <p class="text-yellow-600 font-semibold">Đỗ Big4 EY ngay từ năm 4</p>
+                            <p class="text-gray-600 mt-2">"Khóa Hành trang Big4 thực sự hữu ích, giúp em chuẩn bị tốt nhất cho các vòng tuyển dụng."</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Student Employers -->
+            <section class="py-20 bg-white">
+                <div class="container mx-auto px-4">
+                    <h2 class="text-3xl md:text-4xl font-bold text-center mb-12"><span class="yellow-accent">Học Viên Của Chúng Tôi Đang Công Tác Tại...</span></h2>
+                    <div class="grid grid-cols-3 sm:grid-cols-4 md:grid-cols-6 lg:grid-cols-8 gap-8 items-center">
+                        <img src="https://placehold.co/150x80/cccccc/333333?text=EY" alt="EY" class="mx-auto partner-logo">
+                        <img src="https://placehold.co/150x80/cccccc/333333?text=KPMG" alt="KPMG" class="mx-auto partner-logo">
+                        <img src="https://placehold.co/150x80/cccccc/333333?text=PwC" alt="PwC" class="mx-auto partner-logo">
+                        <img src="https://placehold.co/150x80/cccccc/333333?text=Deloitte" alt="Deloitte" class="mx-auto partner-logo">
+                        <img src="https://placehold.co/150x80/cccccc/333333?text=FPT" alt="FPT" class="mx-auto partner-logo">
+                        <img src="https://placehold.co/150x80/cccccc/333333?text=BIDV" alt="BIDV" class="mx-auto partner-logo">
+                        <img src="https://placehold.co/150x80/cccccc/333333?text=MB" alt="MB Bank" class="mx-auto partner-logo">
+                        <img src="https://placehold.co/150x80/cccccc/333333?text=LG" alt="LG" class="mx-auto partner-logo">
+                        <img src="https://placehold.co/150x80/cccccc/333333?text=Honda" alt="Honda" class="mx-auto partner-logo">
+                        <img src="https://placehold.co/150x80/cccccc/333333?text=Grant+Thornton" alt="Grant Thornton" class="mx-auto partner-logo">
+                        <img src="https://placehold.co/150x80/cccccc/333333?text=RSM" alt="RSM" class="mx-auto partner-logo">
+                        <img src="https://placehold.co/150x80/cccccc/333333?text=Crowe" alt="Crowe" class="mx-auto partner-logo">
+                    </div>
+                </div>
+            </section>
+            
+            <!-- Partners -->
+            <section class="py-20">
+                <div class="container mx-auto px-4">
+                    <h2 class="text-3xl md:text-4xl font-bold text-center mb-12"><span class="yellow-accent">Mạng Lưới Đối Tác Của Chúng Tôi</span></h2>
+                    <div class="grid grid-cols-3 sm:grid-cols-4 md:grid-cols-5 gap-8 items-center">
+                        <img src="https://placehold.co/150x80/cccccc/333333?text=ACCA" alt="ACCA" class="mx-auto partner-logo">
+                        <img src="https://placehold.co/150x80/cccccc/333333?text=ICAEW" alt="ICAEW" class="mx-auto partner-logo">
+                        <img src="https://placehold.co/150x80/cccccc/333333?text=BPP" alt="BPP" class="mx-auto partner-logo">
+                        <img src="https://placehold.co/150x80/cccccc/333333?text=EY" alt="EY" class="mx-auto partner-logo">
+                        <img src="https://placehold.co/150x80/cccccc/333333?text=KPMG" alt="KPMG" class="mx-auto partner-logo">
+                        <img src="https://placehold.co/150x80/cccccc/333333?text=PwC" alt="PwC" class="mx-auto partner-logo">
+                        <img src="https://placehold.co/150x80/cccccc/333333?text=CFA+Institute" alt="CFA Institute" class="mx-auto partner-logo">
+                        <img src="https://placehold.co/150x80/cccccc/333333?text=AAS" alt="AAS" class="mx-auto partner-logo">
+                        <img src="https://placehold.co/150x80/cccccc/333333?text=AAC" alt="AAC" class="mx-auto partner-logo">
+                        <img src="https://placehold.co/150x80/cccccc/333333?text=AEC" alt="AEC" class="mx-auto partner-logo">
+                    </div>
+                </div>
+            </section>
+            
+            <!-- Testimonials -->
+            <section class="py-20 bg-gray-100">
+                <div class="container mx-auto px-4">
+                    <h2 class="text-3xl md:text-4xl font-bold text-center mb-4"><span class="yellow-accent">Cảm Nhận Học Viên</span></h2>
+                    <p class="text-center text-gray-600 mb-12 max-w-3xl mx-auto">Tổng hợp những ý kiến, đánh giá của học viên đã từng tham gia khoá học tại BISC.</p>
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                        <!-- Testimonial Card -->
+                        <div class="bg-white p-8 rounded-lg shadow-lg relative">
+                            <i class="fas fa-quote-left text-yellow-400 text-4xl absolute top-4 left-6 opacity-20"></i>
+                            <div class="flex items-center mb-4">
+                                <img src="https://placehold.co/64x64/a0aec0/ffffff?text=HV" alt="Avatar" class="w-16 h-16 rounded-full mr-4">
+                                <div>
+                                    <h4 class="font-bold text-lg">Hà Thanh</h4>
+                                    <p class="text-sm text-gray-500">Học viên khóa Kỹ năng phỏng vấn</p>
+                                </div>
+                            </div>
+                            <p class="text-gray-700 italic">"Ôi Thương ơi, nay em đi phỏng vấn nhanh lắm ạ. Em nghĩ là chưa tới 10 phút nữa. Sau khi học khóa Speaking and Interviewing Skill, em cảm thấy mình tiến bộ hơn những lần phỏng vấn trước nhiều rồi, dù chưa hết run hoàn toàn nhưng đỡ nhiều rồi ạ. Giá như được gặp cô Thương và thầy Giang sớm hơn thì tốt biết mấy ^^"</p>
+                        </div>
+                        <!-- Testimonial Card -->
+                        <div class="bg-white p-8 rounded-lg shadow-lg relative">
+                             <i class="fas fa-quote-left text-yellow-400 text-4xl absolute top-4 left-6 opacity-20"></i>
+                            <div class="flex items-center mb-4">
+                                <img src="https://placehold.co/64x64/a0aec0/ffffff?text=HV" alt="Avatar" class="w-16 h-16 rounded-full mr-4">
+                                <div>
+                                    <h4 class="font-bold text-lg">Dung Nguyễn</h4>
+                                    <p class="text-sm text-gray-500">Học viên khóa ACCA</p>
+                                </div>
+                            </div>
+                            <p class="text-gray-700 italic">"Cô Thương nhiệt tình lắm ấy chị ạ, với cô dạy cũng rất dễ hiểu nữa. Em thấy khóa học Speaking and Interviewing Skill học rất là vui luôn. Nếu biết đi học off vui thế này, mấy môn ACCA kia em cũng đi học off cho có động lực hơn nữa rồi. Luôn tin tưởng BISC hihiii"</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Latest News -->
+            <section class="py-20 bg-white">
+                <div class="container mx-auto px-4">
+                    <h2 class="text-3xl md:text-4xl font-bold text-center mb-4"><span class="yellow-accent">LATEST NEWS</span></h2>
+                    <p class="text-center text-gray-600 mb-12 max-w-3xl mx-auto">Tổng hợp tin tức, sự kiện mới nhất được cập nhật thường xuyên tại BISC.</p>
+                    <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                        <!-- News Card -->
+                        <div class="bg-white rounded-lg shadow-lg overflow-hidden card-hover transition duration-300">
+                            <img src="https://placehold.co/600x400/e2e8f0/333333?text=News" alt="News Image" class="w-full h-56 object-cover">
+                            <div class="p-6">
+                                <p class="text-sm text-gray-500 mb-2"><i class="far fa-calendar-alt mr-1"></i> 11/08/2025</p>
+                                <h3 class="text-xl font-bold mb-3">Cập nhật Lịch thi ACCA kỳ tháng 12/2025</h3>
+                                <p class="text-gray-700 mb-4 text-sm">Hiệp hội ACCA đã công bố lịch thi chính thức cho kỳ thi tháng 12. Các bạn học viên lưu ý...</p>
+                                <a href="#" class="font-semibold text-yellow-600 hover:text-yellow-700">Xem chi tiết <i class="fas fa-arrow-right ml-1"></i></a>
+                            </div>
+                        </div>
+                        <!-- News Card -->
+                        <div class="bg-white rounded-lg shadow-lg overflow-hidden card-hover transition duration-300">
+                            <img src="https://placehold.co/600x400/e2e8f0/333333?text=News" alt="News Image" class="w-full h-56 object-cover">
+                            <div class="p-6">
+                                <p class="text-sm text-gray-500 mb-2"><i class="far fa-calendar-alt mr-1"></i> 05/08/2025</p>
+                                <h3 class="text-xl font-bold mb-3">PwC Fresh Graduate Programme 2025 chính thức khởi động</h3>
+                                <p class="text-gray-700 mb-4 text-sm">Cơ hội việc làm hấp dẫn cho các bạn sinh viên năm cuối tại một trong những Big4 hàng đầu...</p>
+                                <a href="#" class="font-semibold text-yellow-600 hover:text-yellow-700">Xem chi tiết <i class="fas fa-arrow-right ml-1"></i></a>
+                            </div>
+                        </div>
+                        <!-- News Card -->
+                        <div class="bg-white rounded-lg shadow-lg overflow-hidden card-hover transition duration-300">
+                            <img src="https://placehold.co/600x400/e2e8f0/333333?text=News" alt="News Image" class="w-full h-56 object-cover">
+                            <div class="p-6">
+                                <p class="text-sm text-gray-500 mb-2"><i class="far fa-calendar-alt mr-1"></i> 01/08/2025</p>
+                                <h3 class="text-xl font-bold mb-3">Hội thảo: Con đường chinh phục CFA Charterholder</h3>
+                                <p class="text-gray-700 mb-4 text-sm">Gặp gỡ và giao lưu với các chuyên gia hàng đầu trong lĩnh vực tài chính, lắng nghe chia sẻ...</p>
+                                <a href="#" class="font-semibold text-yellow-600 hover:text-yellow-700">Xem chi tiết <i class="fas fa-arrow-right ml-1"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            
+            <!-- Free Trial Form -->
+            <section id="register-form" class="py-20">
+                <div class="container mx-auto px-4">
+                    <div class="grid md:grid-cols-2 gap-12 items-center bg-white p-10 rounded-xl shadow-2xl">
+                        <div>
+                            <img src="https://placehold.co/600x700/e2e8f0/333333?text=Học+Thử+Miễn+Phí" alt="Học thử" class="rounded-lg w-full h-full object-cover">
+                        </div>
+                        <div class="bg-gray-50 p-8 rounded-lg">
+                            <h2 class="text-2xl md:text-3xl font-bold text-center mb-2">Học Thử - Trải Nghiệm Thật</h2>
+                            <p class="text-center text-gray-600 mb-6">Đăng ký nhận khoá học thử 0 đồng ngay tại đây!</p>
+                            <form>
+                                <div class="mb-4">
+                                    <label for="name" class="block text-gray-700 font-semibold mb-2">Họ và tên</label>
+                                    <input type="text" id="name" class="w-full px-4 py-2 border rounded-lg focus:outline-none focus:ring-2 focus:ring-yellow-400" required>
+                                </div>
+                                <div class="mb-4">
+                                    <label for="phone" class="block text-gray-700 font-semibold mb-2">Số điện thoại</label>
+                                    <input type="tel" id="phone" class="w-full px-4 py-2 border rounded-lg focus:outline-none focus:ring-2 focus:ring-yellow-400" required>
+                                </div>
+                                <div class="mb-4">
+                                    <label for="email" class="block text-gray-700 font-semibold mb-2">Email</label>
+                                    <input type="email" id="email" class="w-full px-4 py-2 border rounded-lg focus:outline-none focus:ring-2 focus:ring-yellow-400" required>
+                                </div>
+                                <div class="mb-4">
+                                    <label for="course" class="block text-gray-700 font-semibold mb-2">Môn muốn học thử</label>
+                                    <select id="course" class="w-full px-4 py-2 border rounded-lg focus:outline-none focus:ring-2 focus:ring-yellow-400">
+                                        <option>ICAEW CFAB - Accounting</option>
+                                        <option>ACCA - Financial Accounting (FA)</option>
+                                        <option>CFA - Level I</option>
+                                        <option>Kỹ năng viết CV</option>
+                                    </select>
+                                </div>
+                                <div class="mb-6">
+                                    <label for="workplace" class="block text-gray-700 font-semibold mb-2">Bạn đang học tập/công tác tại đâu?</label>
+                                    <input type="text" id="workplace" class="w-full px-4 py-2 border rounded-lg focus:outline-none focus:ring-2 focus:ring-yellow-400">
+                                </div>
+                                <button type="submit" class="w-full bg-yellow-400 hover:bg-yellow-500 text-gray-900 font-bold py-3 px-6 rounded-lg transition duration-300">Đăng ký ngay</button>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </div>
+
+        <!-- Placeholder Pages -->
+        <!-- Tab: ACCA -->
+        <div id="acca" class="main-content-page container mx-auto px-4 py-16">
+            <h2 class="text-3xl font-bold text-gray-800 mb-4 text-center">Chương trình đào tạo ACCA</h2>
+            <div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+                <!-- Left Column: General Info -->
+                <div class="lg:col-span-1 space-y-6">
+                    <div class="bg-white p-6 rounded-lg shadow">
+                        <h3 class="text-lg font-bold text-blue-700 mb-3">Tổng quan về ACCA</h3>
+                        <p class="text-sm text-gray-600">ACCA (the Association of Chartered Certified Accountants) là chứng chỉ Kế toán Công chứng Anh Quốc, được công nhận trên 180 quốc gia.</p>
+                    </div>
+                    <div class="bg-white p-6 rounded-lg shadow">
+                        <h3 class="text-lg font-bold text-blue-700 mb-3">Tại sao nên chọn ACCA?</h3>
+                        <p class="text-sm text-gray-600">Mở ra cơ hội nghề nghiệp toàn cầu, cung cấp kiến thức tài chính, kế toán, kiểm toán, quản trị chiến lược toàn diện.</p>
+                    </div>
+                     <div class="bg-white p-6 rounded-lg shadow">
+                        <h3 class="text-lg font-bold text-blue-700 mb-3">Điều kiện học ACCA</h3>
+                        <p class="text-sm text-gray-600">Dành cho sinh viên đại học, người đi làm. Không yêu cầu đầu vào chuyên ngành kế toán, tài chính.</p>
+                    </div>
+                    <div class="bg-white p-6 rounded-lg shadow">
+                        <h3 class="text-lg font-bold text-blue-700 mb-3">Thông tin chung</h3>
+                         <ul class="space-y-2 text-sm text-gray-600">
+                            <li><a href="#" class="hover:underline hover:text-blue-600">Chương trình ACCA cập nhật 2027</a></li>
+                            <li><a href="#" class="hover:underline hover:text-blue-600">Lịch khai giảng ACCA</a></li>
+                            <li><a href="#" class="hover:underline hover:text-blue-600">Lịch thi ACCA </a></li>
+                            <li><a href="#" class="hover:underline hover:text-blue-600">Lệ phí & phí</a></li>
+                            <li><a href="#" class="hover:underline hover:text-blue-600">ACCA Remote Exam</a></li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Right Column: Program Details -->
+                <div class="lg:col-span-2 space-y-6">
+                    <div class="bg-white p-6 rounded-lg shadow">
+                        <h3 class="text-lg font-bold text-blue-700 mb-4">Chương trình FIA - Nền tảng ACCA</h3>
+                        <p class="text-sm text-gray-600 mb-3">Chương trình FIA (Foundations in Accountancy) là lộ trình nhập môn cho những ai muốn bắt đầu với ACCA nhưng chưa đủ điều kiện đầu vào trực tiếp.</p>
+                        <a href="#" class="text-sm font-semibold text-blue-600 hover:underline">Tìm hiểu thêm về FIA &rarr;</a>
+                    </div>
+                     <div class="bg-white p-6 rounded-lg shadow">
+                        <h3 class="text-lg font-bold text-blue-700 mb-4">Lộ trình học ACCA</h3>
+                        <div class="space-y-4">
+                            <div>
+                                <h4 class="font-semibold text-gray-800">Cấp độ Applied Knowledge</h4>
+                                <ul class="list-disc list-inside text-sm text-gray-600 mt-2 space-y-1">
+                                    <li>Business and Technology (BT)</li>
+                                    <li>Management Accounting (MA)</li>
+                                    <li>Financial Accounting (FA)</li>
+                                </ul>
+                            </div>
+                            <div>
+                                <h4 class="font-semibold text-gray-800">Cấp độ Applied Skills</h4>
+                                 <ul class="list-disc list-inside text-sm text-gray-600 mt-2 space-y-1 grid grid-cols-2 gap-x-4">
+                                    <li>Corporate and Business Law (LW)</li>
+                                    <li>Performance Management (PM)</li>
+                                    <li>Taxation (TX)</li>
+                                    <li>Financial Reporting (FR)</li>
+                                    <li>Audit and Assurance (AA)</li>
+                                    <li>Financial Management (FM)</li>
+                                </ul>
+                            </div>
+                            <div>
+                                <h4 class="font-semibold text-gray-800">Cấp độ Strategic Professional</h4>
+                                <p class="text-xs text-gray-500 italic mb-2">Bao gồm 2 môn bắt buộc và 2 môn tự chọn.</p>
+                                <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                                    <div>
+                                        <h5 class="font-medium text-sm text-gray-700">Môn bắt buộc:</h5>
+                                        <ul class="list-disc list-inside text-sm text-gray-600 mt-1">
+                                            <li>Strategic Business Leader (SBL)</li>
+                                            <li>Strategic Business Reporting (SBR)</li>
+                                        </ul>
+                                    </div>
+                                    <div>
+                                        <h5 class="font-medium text-sm text-gray-700">Môn tự chọn (chọn 2/4):</h5>
+                                        <ul class="list-disc list-inside text-sm text-gray-600 mt-1">
+                                            <li>Advanced Financial Management (AFM)</li>
+                                            <li>Advanced Performance Management (APM)</li>
+                                            <li>Advanced Taxation (ATX)</li>
+                                            <li>Advanced Audit and Assurance (AAA)</li>
+                                        </ul>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- Tab: CFA -->
+        <div id="cfa" class="main-content-page container mx-auto px-4 py-16"> 
+        <div x-show="activeTab === 'cfa'" x-transition class="space-y-12">
+            <h2 class="text-3xl font-bold text-gray-800 mb-4 text-center">Chương trình đào tạo CFA</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-12 items-start">
+                <div class="space-y-8">
+                    <div><h3 class="text-xl font-bold text-blue-700 mb-3">Tổng quan về CFA</h3><p class="text-gray-600">CFA (Chartered Financial Analyst) là "tiêu chuẩn vàng" trong ngành phân tích đầu tư tài chính, được công nhận toàn cầu.</p></div>
+                    <div><h3 class="text-xl font-bold text-blue-700 mb-3">Tại sao nên chọn CFA?</h3><p class="text-gray-600">Mang lại kiến thức chuyên sâu, kỹ năng thực tiễn, và mở ra cơ hội thăng tiến vượt bậc trong sự nghiệp tài chính.</p></div>
+                    <div><h3 class="text-xl font-bold text-blue-700 mb-3">Điều kiện học & thi</h3><p class="text-gray-600">Dành cho sinh viên và người đi làm. Thí sinh cần vượt qua 3 cấp độ thi để nhận chứng chỉ.</p></div>
+                </div>
+                <div class="bg-white p-6 rounded-lg shadow">
+                    <h3 class="text-xl font-bold text-blue-700 mb-4 border-b pb-2">Lộ trình học tập</h3>
+                    <ul class="space-y-3 text-gray-700">
+                        <li class="font-semibold">CFA Level I: Nền tảng tài chính & công cụ đầu tư.</li>
+                        <li class="font-semibold">CFA Level II: Phân tích, định giá tài sản & vốn ở mức chuyên sâu.</li>
+                        <li class="font-semibold">CFA Level III: Quản lý danh mục rủi ro & đạo đức ở tâm chiến lược.</li>
+                    </ul>
+                    <hr class="my-6">
+                    <h3 class="text-xl font-bold text-blue-700 mb-4">Thông tin chung</h3>
+                    <ul class="space-y-2 text-sm text-gray-600">
+                        <li><a href="#" class="hover:underline">Lịch khai giảng CFA tại BISC</a></li>
+                        <li><a href="#" class="hover:underline">Lịch thi CFA chính thức</a></li>
+                        <li><a href="#" class="hover:underline">Phí & lệ thi</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+        </div>
+            <!-- Tab: Thi đỗ Big4 -->
+         <div id="big4" class="main-content-page container mx-auto px-4 py-16">
+            <h2 class="text-3xl font-bold text-gray-800 text-center">Chinh phục kỳ tuyển dụng Big4, Nonbig...</h2>
+            <p class="text-center text-gray-600 max-w-3xl mx-auto">Chương trình được thiết kế đặc biệt để trang bị cho học viên đầy đủ kiến thức chuyên môn và kỹ năng mềm cần thiết để vượt qua các vòng tuyển dụng khắt khe của Big4 (Deloitte, PwC, EY, KPMG), Nonbig...</p>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div class="bg-white p-6 rounded-lg shadow-lg"><h3 class="font-bold text-blue-700 mb-2">Kỹ năng viết CV</h3><p class="text-sm text-gray-600">Học cách trình bày một CV ấn tượng, chuyên nghiệp, làm nổi bật điểm mạnh của bản thân.</p></div>
+                <div class="bg-white p-6 rounded-lg shadow-lg"><h3 class="font-bold text-blue-700 mb-2">Phỏng vấn & Giao tiếp</h3><p class="text-sm text-gray-600">Tự tin trả lời các câu hỏi phỏng vấn hóc búa, rèn luyện kỹ năng giao tiếp hiệu quả.</p></div>
+                <div class="bg-white p-6 rounded-lg shadow-lg"><h3 class="font-bold text-blue-700 mb-2">Kỹ năng Excel & Tin học</h3><p class="text-sm text-gray-600">Thành thạo các công cụ văn phòng thiết yếu, đặc biệt là Excel cho phân tích dữ liệu.</p></div>
+                <div class="bg-white p-6 rounded-lg shadow-lg"><h3 class="font-bold text-blue-700 mb-2">Hành trang Big4</h3><p class="text-sm text-gray-600">Trang bị kiến thức và kỹ năng mềm, hỗ trợ sửa CV và phỏng vấn cá nhân 1-1, phục vụ cho các kỳ tuyển dụng.</p></div>
+                <div class="bg-white p-6 rounded-lg shadow-lg"><h3 class="font-bold text-blue-700 mb-2">Chiến binh Kiểm toán</h3><p class="text-sm text-gray-600">Thực hành các case study thực tế, giải quyết tình huống như một kiểm toán viên thực thụ.</p></div>
+                <div class="bg-white p-6 rounded-lg shadow-lg"><h3 class="font-bold text-blue-700 mb-2">Kỹ năng thuyết trình</h3><p class="text-sm text-gray-600">Xây dựng bài thuyết trình logic, cuốn hút và trình bày một cách chuyên nghiệp.</p></div>
+            </div>
+        </div>
+        </div>
+        <!-- Tab: Khóa ngắn hạn -->
+         <div id="short-courses" class="main-content-page container mx-auto px-4 py-16">
+        <div x-show="activeTab === 'short-courses'" x-transition class="space-y-12">
+            <h2 class="text-3xl font-bold text-gray-800 text-center">Các khóa học ngắn hạn</h2>
+            <p class="text-center text-gray-600 max-w-3xl mx-auto">Nâng cao kỹ năng chuyên môn, cập nhật kiến thức thực tiễn để áp dụng ngay vào công việc với các khóa học được thiết kế cô đọng, hiệu quả.</p>
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
+                <div class="bg-white p-6 rounded-lg shadow-lg text-center"><h3 class="font-bold text-xl text-blue-700 mb-2">Kế toán</h3><p class="text-sm text-gray-600">Dành cho người mất gốc, kế toán tổng hợp, kế toán thuế...</p></div>
+                <div class="bg-white p-6 rounded-lg shadow-lg text-center"><h3 class="font-bold text-xl text-blue-700 mb-2">Kiểm toán</h3><p class="text-sm text-gray-600">Kiểm toán nội bộ, kiểm toán báo cáo tài chính...</p></div>
+                <div class="bg-white p-6 rounded-lg shadow-lg text-center"><h3 class="font-bold text-xl text-blue-700 mb-2">Tài chính</h3><p class="text-sm text-gray-600">Phân tích tài chính doanh nghiệp, lập kế hoạch tài chính...</p></div>
+                <div class="bg-white p-6 rounded-lg shadow-lg text-center"><h3 class="font-bold text-xl text-blue-700 mb-2">Tiếng Anh</h3><p class="text-sm text-gray-600">Tiếng Anh chuyên ngành Kế toán - Kiểm toán - Tài chính, Tiếng Anh giao tiếp, Tiếng Anh phỏng vấn,...</p></div>
+            </div>
+        </div>
+        </div
+    <!-- Tab: Đào tạo Online -->
+        <div id="inhouse" class="main-content-page container mx-auto px-4 py-16">
+        <div x-show="activeTab === 'inhouse'" x-transition class="text-center">
+            <h2 class="text-3xl font-bold text-gray-800 mb-4">Đào tạo doanh nghiệp (In-house)</h2>
+            <p class="text-gray-600 max-w-3xl mx-auto mb-8">BISC thiết kế các chương trình đào tạo "may đo" theo nhu cầu cụ thể của từng doanh nghiệp, giúp nâng cao năng lực đội ngũ nhân sự và đáp ứng các mục tiêu chiến lược của tổ chức. Chúng tôi cung cấp các khóa học về ACCA, CFA, kỹ năng tài chính, kế toán, kiểm toán và nhiều hơn nữa.</p>
+            <a href="#" class="mt-2 inline-block bg-blue-600 text-white font-bold py-3 px-8 rounded-lg hover:bg-blue-700 transition-all duration-300 shadow-md hover:shadow-lg">Liên hệ tư vấn</a>
+        </div>
+                    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                        <!-- Course Card 1 -->
+                        <div class="bg-white rounded-lg shadow-lg overflow-hidden card-hover transition duration-300">
+                            <img src="https://placehold.co/600x400/e2e8f0/333333?text=Audit+and+Assurance" alt="Course Image" class="w-full h-56 object-cover">
+                            <div class="p-6">
+                                <h3 class="text-xl font-bold mb-2">Kiến thức kế toán</h3>
+                                <div class="flex items-center text-sm text-gray-600 mb-4 space-x-4">
+                                    <span><i class="far fa-calendar-alt mr-1"></i> Bắt đầu: 31/08/2025</span>
+                                    <span><i class="fas fa-map-marker-alt mr-1"></i> Online</span>
+                                </div>
+                                <p class="text-gray-700 mb-4">Ở một thế giới và xu hướng quốc tế hoá đang dần được đề cao, việc sở hữu một chứng chỉ kế toán quốc tế đã...</p>
+                                <div class="flex justify-between items-center">
+                            
+                                    <a href="#" class="bg-blue-900 text-white font-semibold py-2 px-4 rounded-md hover:bg-blue-800 transition">Xem chi tiết</a>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- Course Card 2 -->
+                        <div class="bg-white rounded-lg shadow-lg overflow-hidden card-hover transition duration-300">
+                            <img src="https://placehold.co/600x400/e2e8f0/333333?text=Financial+Reporting" alt="Course Image" class="w-full h-56 object-cover">
+                            <div class="p-6">
+                                <h3 class="text-xl font-bold mb-2">Kiến thức tài chính</h3>
+                                <div class="flex items-center text-sm text-gray-600 mb-4 space-x-4">
+                                    <span><i class="far fa-calendar-alt mr-1"></i> Bắt đầu: 02/09/2025</span>
+                                    <span><i class="fas fa-map-marker-alt mr-1"></i> Offline</span>
+                                </div>
+                                <p class="text-gray-700 mb-4">Với phát triển mạnh mẽ của nền kinh tế và nhu cầu tăng cao về các tài chính dịch vụ...</p>
+                                <div class="flex justify-between items-center">
+                                    
+                                    <a href="#" class="bg-blue-900 text-white font-semibold py-2 px-4 rounded-md hover:bg-blue-800 transition">Xem chi tiết</a>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- Course Card 3 -->
+                        <div class="bg-white rounded-lg shadow-lg overflow-hidden card-hover transition duration-300">
+                            <img src="https://placehold.co/600x400/e2e8f0/333333?text=Hành+trang+Big4" alt="Course Image" class="w-full h-56 object-cover">
+                            <div class="p-6">
+                                <h3 class="text-xl font-bold mb-2">Kiến thức thuế</h3>
+                                <div class="flex items-center text-sm text-gray-600 mb-4 space-x-4">
+                                    <span><i class="far fa-calendar-alt mr-1"></i> Bắt đầu: 06/09/2025</span>
+                                    <span><i class="fas fa-map-marker-alt mr-1"></i> Offline & Online</span>
+                                </div>
+                                <p class="text-gray-700 mb-4">Thuế tài nguyên là khoản thuế bắt buộc mà các doanh nghiệp hoặc cá nhân phải nộp</p>
+                                <div class="flex justify-between items-center">
+                                    
+                                    <a href="#" class="bg-blue-900 text-white font-semibold py-2 px-4 rounded-md hover:bg-blue-800 transition">Xem chi tiết</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+        </div>
+    </div>
+        <!-- Tab: Đào tạo Online -->
+        <div id="online" class="main-content-page container mx-auto px-4 py-16">
+        <div x-show="activeTab === 'online'" x-transition class="space-y-12">
+            <h2 class="text-3xl font-bold text-gray-800 text-center">Học Online hiệu quả cùng BISC</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
+                <div class="space-y-6">
+                    <h3 class="text-2xl font-bold text-blue-700">Tại sao nên lựa chọn BISC?</h3>
+                    <p class="text-gray-600">Với nền tảng công nghệ hiện đại và đội ngũ giảng viên chuyên nghiệp, BISC cam kết mang lại trải nghiệm học tập online chất lượng không thua kém lớp học truyền thống.</p>
+                    <ul class="space-y-3">
+                        <li class="flex items-start"><span class="text-green-500 font-bold mr-2">✔</span><span>Lộ trình học cá nhân hóa, phù hợp với mọi trình độ.</span></li>
+                        <li class="flex items-start"><span class="text-green-500 font-bold mr-2">✔</span><span>Hỗ trợ 24/7 từ giảng viên và trợ giảng.</span></li>
+                        <li class="flex items-start"><span class="text-green-500 font-bold mr-2">✔</span><span>Hệ thống bài giảng, tài liệu độc quyền, cập nhật liên tục.</span></li>
+                    </ul>
+                </div>
+                <div class="bg-white p-6 rounded-lg shadow">
+                    <h3 class="text-xl font-bold text-blue-700 mb-4">Hướng dẫn & Hỗ trợ</h3>
+                    <ul class="space-y-2 text-sm text-gray-600">
+                        <li><a href="#" class="hover:underline font-medium">Lợi ích vượt trội khi học Online</a></li>
+                        <li><a href="#" class="hover:underline font-medium">Hướng dẫn bắt đầu học Online</a></li>
+                        <li><a href="#" class="hover:underline font-medium">Các phương thức thanh toán khóa học</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+<!-- Tab: Ưu đãi -->
+        <div id="scholarship" class="main-content-page container mx-auto px-4 py-16">   
+        <div x-show="activeTab === 'promo'" x-transition class="space-y-12">
+            <h2 class="text-3xl font-bold text-gray-800 text-center">Ưu đãi & Học bổng</h2>
+            <p class="text-center text-gray-600 max-w-3xl mx-auto">BISC luôn mang đến những chương trình ưu đãi hấp dẫn cùng các suất học bổng giá trị, được thiết kế để đồng hành và hỗ trợ tối đa cho học viên trên hành trình chinh phục những chứng chỉ quốc tế danh giá, mở rộng cơ hội nghề nghiệp và khẳng định năng lực bản thân.</p>
+            </div>
+                    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                        <!-- Course Card 1 -->
+                        <div class="bg-white rounded-lg shadow-lg overflow-hidden card-hover transition duration-300">
+                            <img src="https://placehold.co/600x400/e2e8f0/333333?text=Audit+and+Assurance" alt="Course Image" class="w-full h-56 object-cover">
+                            <div class="p-6">
+                                <h3 class="text-xl font-bold mb-2">Ưu đãi Combo ACCA Mừng 2.9: Giảm Ngay 2.900.000 VNĐ Tại FTMS)</h3>
+                                <div class="flex items-center text-sm text-gray-600 mb-4 space-x-4">
+                                    <span><i class="far fa-calendar-alt mr-1"></i> Áp dụng: 31/08/2025</span>
+                                    <span><i class="fas fa-map-marker-alt mr-1"></i> Hồ Chí Minh</span>
+                                </div>
+                                <p class="text-gray-700 mb-4">Nhân dịp Quốc Khánh 2/9, FTMS triển khai chương trình ưu đãi đặc biệt</p>
+                                <div class="flex justify-between items-center">
+                            
+                                    <a href="#" class="bg-blue-900 text-white font-semibold py-2 px-4 rounded-md hover:bg-blue-800 transition">Xem chi tiết</a>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- Course Card 2 -->
+                        <div class="bg-white rounded-lg shadow-lg overflow-hidden card-hover transition duration-300">
+                            <img src="https://placehold.co/600x400/e2e8f0/333333?text=Financial+Reporting" alt="Course Image" class="w-full h-56 object-cover">
+                            <div class="p-6">
+                                <h3 class="text-xl font-bold mb-2">MỪNG TẾT ĐỘC LẬP - HỌC TẬP ĐỂ VƯƠN XA</h3>
+                                <div class="flex items-center text-sm text-gray-600 mb-4 space-x-4">
+                                    <span><i class="far fa-calendar-alt mr-1"></i> Áp dụng đến: 02/09/2025</span>
+                                    <span><i class="fas fa-map-marker-alt mr-1"></i> Hà Nội</span>
+                                </div>
+                                <p class="text-gray-700 mb-4">Chào mừng 80 năm Quốc Khánh 2/9, FTMS triển khai chương trình ưu đãi đặc biệt dành cho các bạn học viên</p>
+                                <div class="flex justify-between items-center">
+                                    
+                                    <a href="#" class="bg-blue-900 text-white font-semibold py-2 px-4 rounded-md hover:bg-blue-800 transition">Xem chi tiết</a>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- Course Card 3 -->
+                        <div class="bg-white rounded-lg shadow-lg overflow-hidden card-hover transition duration-300">
+                            <img src="https://placehold.co/600x400/e2e8f0/333333?text=Hành+trang+Big4" alt="Course Image" class="w-full h-56 object-cover">
+                            <div class="p-6">
+                                <h3 class="text-xl font-bold mb-2">HỌC CFA - CÓ ĐÔI LỢI GẤP BỘI</h3>
+                                <div class="flex items-center text-sm text-gray-600 mb-4 space-x-4">
+                                    
+                                    <span><i class="fas fa-map-marker-alt mr-1"></i> Hà Nội</span>
+                                </div>
+                                <p class="text-gray-700 mb-4">Đôi Bạn Cùng Tiến _ Chốt Liền Deal Xịn</p>
+                                <div class="flex justify-between items-center">
+                                    
+                                    <a href="#" class="bg-blue-900 text-white font-semibold py-2 px-4 rounded-md hover:bg-blue-800 transition">Xem chi tiết</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-blue-900 text-white">
+        <div class="container mx-auto px-4 py-16">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+                <!-- Column 1: Info -->
+                <div class="md:col-span-2">
+                    <img src="https://placehold.co/150x50/FFFFFF/003366?text=BISC" alt="BISC Logo" class="mb-4">
+                    <p class="mb-4 max-w-md">Trung tâm đào tạo BISC là đơn vị với nhiều năm kinh nghiệm đào tạo bằng cấp nghề nghiệp chuyên nghiệp ICAEW và các chương trình kế toán - kiểm toán - tài chính cho doanh nghiệp.</p>
+                    <p class="mb-2"><i class="fas fa-phone-alt mr-2"></i> Hotline: <a href="tel:0858822168" class="hover:underline">0858 822 168</a></p>
+                    <p><i class="fas fa-map-marker-alt mr-2"></i> Địa chỉ: Tầng 2, 71 Chùa Láng - Đống Đa - Hà Nội</p>
+                </div>
+                <!-- Column 2: Sitemap -->
+                <div>
+                    <h4 class="font-bold text-lg mb-4">Our Sitemap</h4>
+                    <ul class="space-y-2">
+                        <li><a href="#" class="hover:text-yellow-400 transition">Trang chủ</a></li>
+                        <li><a href="#" class="hover:text-yellow-400 transition">Khoá học</a></li>
+                        <li><a href="#" class="hover:text-yellow-400 transition">Tin tức</a></li>
+                        <li><a href="#" class="hover:text-yellow-400 transition">Sự kiện</a></li>
+                        <li><a href="#" class="hover:text-yellow-400 transition">Tuyển dụng</a></li>
+                        <li><a href="#" class="hover:text-yellow-400 transition">Liên hệ</a></li>
+                    </ul>
+                </div>
+                <!-- Column 3: Newsletter -->
+                <div>
+                    <h4 class="font-bold text-lg mb-4">Newsletter</h4>
+                    <p class="mb-4">Sign up to our newsletter to get latest updates & services:</p>
+                    <form class="flex">
+                        <input type="email" placeholder="Nhập địa chỉ email" class="w-full rounded-l-md px-4 py-2 text-gray-800 focus:outline-none">
+                        <button type="submit" class="bg-yellow-400 text-blue-900 px-4 py-2 rounded-r-md hover:bg-yellow-500 transition">
+                            <i class="fas fa-paper-plane"></i>
+                        </button>
+                    </form>
+                    <div class="mt-6">
+                        <h4 class="font-bold text-lg mb-4">Chính sách</h4>
+                         <ul class="space-y-2">
+                            <li><a href="#" class="hover:text-yellow-400 transition">Chính sách bảo mật</a></li>
+                            <li><a href="#" class="hover:text-yellow-400 transition">Điều khoản sử dụng</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="bg-blue-800 py-4">
+            <div class="container mx-auto px-4 text-center text-sm text-gray-300">
+                &copy; 2019 BISC Academy. All Rights Reserved.
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function () {
+            const mobileMenuButton = document.getElementById('mobile-menu-button');
+            const mobileMenu = document.getElementById('mobile-menu');
+            const pageLinks = document.querySelectorAll('.page-link');
+            const mainContent = document.getElementById('main-content');
+            const contentPages = document.querySelectorAll('.main-content-page');
+
+            // Toggle mobile menu
+            mobileMenuButton.addEventListener('click', function () {
+                mobileMenu.classList.toggle('hidden');
+            });
+
+            // Function to switch pages
+            function switchPage(targetId) {
+                // Hide all pages
+                contentPages.forEach(page => {
+                    page.classList.remove('active');
+                });
+
+                // Show the target page
+                const targetPage = document.getElementById(targetId);
+                if (targetPage) {
+                    targetPage.classList.add('active');
+                } else {
+                    // If target doesn't exist, show home
+                    document.getElementById('home').classList.add('active');
+                }
+                 window.scrollTo(0, 0); // Scroll to top of the page
+            }
+
+            // Add click event listeners to all page links
+            pageLinks.forEach(link => {
+                link.addEventListener('click', function (e) {
+                    e.preventDefault();
+                    const targetId = this.getAttribute('data-target');
+                    switchPage(targetId);
+
+                    // Hide mobile menu after click
+                    if (!mobileMenu.classList.contains('hidden')) {
+                        mobileMenu.classList.add('hidden');
+                    }
+                });
+            });
+
+            // Smooth scroll for anchor links within the home page
+            document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+                anchor.addEventListener('click', function (e) {
+                    const href = this.getAttribute('href');
+                    // Check if it's an internal page link or a real anchor
+                    if (href.length > 1 && document.querySelector(href)) {
+                        const targetElement = document.querySelector(href);
+                        // Only prevent default if the target is not a page container
+                        if (targetElement && !targetElement.classList.contains('main-content-page')) {
+                             e.preventDefault();
+                             targetElement.scrollIntoView({
+                                behavior: 'smooth'
+                            });
+                        }
+                    }
+                });
+            });
+        });
+    </script>
+
+</body>
+</html>
